@@ -13,5 +13,5 @@
         * [編成画像出力](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)
 * その他
     * [インストール](https://github.com/yosxpeee/ElectronicObserver/wiki/install)
-    * 更新履歴
+    * [更新履歴](https://github.com/yosxpeee/ElectronicObserver/wiki/ChangeLog)
     * [FAQ](https://github.com/yosxpeee/ElectronicObserver/wiki/FAQ)
