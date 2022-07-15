@@ -56,12 +56,13 @@
 * 司令部Lv
 ### 艦船パラメータ記録
 ファイル名: ShipParameterRecord.csv
-([図鑑](https://github.com/andanteyk/ElectronicObserver/wiki/Album)・[羅針盤](https://github.com/andanteyk/ElectronicObserver/wiki/Compass)等の表示に使用します)
+([図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/Album)・[羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)等の表示に使用します)
 * 艦船ID/艦名
 * 各種パラメータ
 * 初期装備/搭載機数
 * ドロップ・図鑑説明
 ### 備考
 * 資源履歴は「毎時0分を過ぎてから最初に母港に戻った時」に記録されます。
-* ツール終了時にレコードファイルがロックされている(Excelで開いているなど)場合、データは失われます。ご注意ください。
+* ツール終了時にレコードファイルがロックされている(Excelで開いているなど)場合、  
+データは失われます。ご注意ください。
 * 艦船パラメータ記録の図鑑欄は手書きできます。深海棲艦の紹介文などを書き込むこともできます。
