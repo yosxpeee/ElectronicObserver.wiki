@@ -3,7 +3,7 @@
 # 七四式電子観測儀
 ![01_home01](https://user-images.githubusercontent.com/29325179/179132233-a94d0b42-06e6-48ed-b23f-fb544dec1a31.png)
 ## ダウンロード
-[Release](https://github.com/yosxpeee/ElectronicObserver/releases) から最新のものをご利用ください。
+[Release](https://github.com/yosxpeee/ElectronicObserver/releases) から最新のものをご利用ください。  
 本リポジトリでの更新履歴は [こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/ChangeLog) です。
 ## インストール
 インストールについては [こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/Install) を参照ください。
