@@ -14,7 +14,7 @@
 
 ## 詳細
 ### 建造履歴
-ファイル名: ConstructionRecord.csv
+ファイル名: `ConstructionRecord.csv`
 * 建造艦船ID/艦船名
 * 建造日時
 * 投入資材
@@ -23,14 +23,14 @@
 * 旗艦ID/旗艦名
 * 司令部Lv
 ### 開発履歴
-ファイル名: DevelopmentRecord.csv
+ファイル名: `DevelopmentRecord.csv`
 * 開発装備ID/装備名
 * 開発日時
 * 投入資材
 * 旗艦ID/旗艦名/旗艦艦種
 * 司令部Lv
 ### 敵編成記録
-ファイル名: EnemyFleetRecord.csv  
+ファイル名: `EnemyFleetRecord.csv ` 
 ([羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)の敵編成予測に使用します)
 * 敵編成ID
 * 敵艦隊名
@@ -39,12 +39,12 @@
 * 所属艦名・IDリスト
 * 経験値
 ### 資源履歴
-ファイル名: ResourceRecord.csv
+ファイル名: `ResourceRecord.csv`
 * 記録日時
 * 各資源・資材量
 * 司令部Lv・提督経験値
 ### 艦船ドロップ履歴
-ファイル名: ShipDropRecord.csv
+ファイル名: `ShipDropRecord.csv`
 * ドロップ艦ID/艦名
 * ドロップアイテムID/アイテム名
 * ドロップ装備ID/装備名
@@ -55,7 +55,7 @@
 * 勝利ランク
 * 司令部Lv
 ### 艦船パラメータ記録
-ファイル名: ShipParameterRecord.csv  
+ファイル名: `ShipParameterRecord.csv`  
 ([艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)・[装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)・[羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)等の表示に使用します)
 * 艦船ID/艦名
 * 各種パラメータ
