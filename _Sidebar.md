@@ -6,6 +6,7 @@
         * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
+        * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
     * ツール
         * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
         * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
