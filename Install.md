@@ -55,7 +55,7 @@
 5. ElectronicObserver.exe を起動し、動作するか確認します。
 
 起動しなかった場合は、上述した「動作環境」にあるプログラムがインストールされているか確認してみてください。  
-また、[FAQ](https://github.com/andanteyk/ElectronicObserver/wiki/FAQ) により詳しい対処法を掲載しています。ご確認ください。
+また、[FAQ](https://github.com/yosxpeee/ElectronicObserver/wiki/FAQ) により詳しい対処法を掲載しています。ご確認ください。
 ## 通信設定
 **注意：**
 **この説明が正しく、最善の方法である保障は全くありません。**
@@ -67,7 +67,17 @@
 特別な設定は不要です。  
 メインウインドウの`表示`メニューから[ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)を開き、通常通りログイン・プレイしてください。
 ### プロキシを手動設定する方法
+※工事中。最近のブラウザでの設定を勉強してきます。
 ## 起動直後にすべきこと
+上記設定を完了して、起動可能になった後(初回起動時)にすべきことです。
+1. 本ツールを起動する。
+1. 自由に[設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)を行う。
+    * [編成画像出力](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator) を利用したい場合は、通信→通信内容を保存する 及び Other にチェックを入れてください。
+1. メニューの「表示」から、適当なウィンドウを配置する。
+1. 艦これに接続・起動し、母港画面に移動する。
+1. 艦これ本体の図鑑画面に移動し、艦船図鑑の全てのタブを開く。
+    * 左側の「艦船図鑑　①」といったタブを開けば OK です。「No. 001～010」や艦の個別ページを開く必要はありません。
+    * これによって本ツールの[艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)のデータが更新されます。
 ## アップデート
 ## バックアップ
 ## アンインストール
