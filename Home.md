@@ -8,7 +8,7 @@
 ## 各機能について
 全ての機能において艦これ本体の送受信する情報に干渉する操作は行っていません。
 ## ファイル
-* レコード
+* [レコード](https://github.com/yosxpeee/ElectronicObserver/wiki/Record)
 * レイアウト
 * 通知
 * 設定
