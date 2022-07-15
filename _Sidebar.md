@@ -1,1 +1,1 @@
-* トップページ
+* [トップページ](https://github.com/yosxpeee/ElectronicObserver/wiki)
