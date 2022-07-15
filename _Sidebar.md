@@ -1,8 +1,8 @@
 * [トップページ](https://github.com/yosxpeee/ElectronicObserver/wiki)
     * [メインウィンドウ](https://github.com/yosxpeee/ElectronicObserver/wiki/Main)
     * ファイル
-        * レコード
-        * レイアウト
+        * [レコード](https://github.com/yosxpeee/ElectronicObserver/wiki/Record)
+        * [レイアウト](https://github.com/yosxpeee/ElectronicObserver/wiki/Layout)
     * 表示
     * ツール
 * その他
