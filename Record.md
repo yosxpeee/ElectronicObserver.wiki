@@ -30,7 +30,7 @@
 * 旗艦ID/旗艦名/旗艦艦種
 * 司令部Lv
 ### 敵編成記録
-ファイル名: EnemyFleetRecord.csv
+ファイル名: EnemyFleetRecord.csv  
 ([羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)の敵編成予測に使用します)
 * 敵編成ID
 * 敵艦隊名
@@ -55,7 +55,7 @@
 * 勝利ランク
 * 司令部Lv
 ### 艦船パラメータ記録
-ファイル名: ShipParameterRecord.csv
+ファイル名: ShipParameterRecord.csv  
 ([艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)・[装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)・[羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)等の表示に使用します)
 * 艦船ID/艦名
 * 各種パラメータ
