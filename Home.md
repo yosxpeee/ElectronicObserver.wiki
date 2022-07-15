@@ -33,7 +33,7 @@
 * 情報
 * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
 * 戦闘
-* ブラウザ
+* [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
 * ログ
 * ウィンドウキャプチャ
 * JSON
