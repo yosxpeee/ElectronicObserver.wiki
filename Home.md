@@ -1,6 +1,7 @@
 ※現在工事中。あっちこっちページがなかったりしてます。
 
 # 七四式電子観測儀
+![01_home01](https://user-images.githubusercontent.com/29325179/179132233-a94d0b42-06e6-48ed-b23f-fb544dec1a31.png)
 ## ダウンロード
 [Release](https://github.com/yosxpeee/ElectronicObserver/releases) から最新のものをご利用ください。
 ## インストール
@@ -17,7 +18,6 @@
     * 七四式を終了します。
 ### 表示
 各機能はそれぞれウィンドウとして独立しており、自由にドッキング・タブ化するなどしてレイアウト可能です。
-![01_home01](https://user-images.githubusercontent.com/29325179/179132233-a94d0b42-06e6-48ed-b23f-fb544dec1a31.png)
 * 艦隊
 * 艦隊一覧
 * 艦船グループ
