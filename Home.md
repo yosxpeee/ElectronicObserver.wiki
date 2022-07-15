@@ -47,7 +47,7 @@
 * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
 * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
 * 対空砲火詳細
-* 編成画像出力
+* [編成画像出力](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)
 * 基地航空隊編成
 * 必要経験値計算
 * 遠征可否チェック
