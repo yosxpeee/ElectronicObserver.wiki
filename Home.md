@@ -10,7 +10,7 @@
 以下にメインウィンドウのメニューの順に説明を記載、もしくは詳細ページへのリンクを記載します。
 ### ファイル
 * [レコード](https://github.com/yosxpeee/ElectronicObserver/wiki/Record)
-* レイアウト
+* [レイアウト](https://github.com/yosxpeee/ElectronicObserver/wiki/Layout)
 * 通知
 * 設定
 * 終了
