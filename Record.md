@@ -30,7 +30,7 @@
 * 旗艦ID/旗艦名/旗艦艦種
 * 司令部Lv
 ### 敵編成記録
-ファイル名: `EnemyFleetRecord.csv ` 
+ファイル名: `EnemyFleetRecord.csv`  
 ([羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)の敵編成予測に使用します)
 * 敵編成ID
 * 敵艦隊名
