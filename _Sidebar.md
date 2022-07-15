@@ -3,6 +3,7 @@
     * ファイル
         * [レコード](https://github.com/yosxpeee/ElectronicObserver/wiki/Record)
         * [レイアウト](https://github.com/yosxpeee/ElectronicObserver/wiki/Layout)
+        * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
     * ツール
 * その他
