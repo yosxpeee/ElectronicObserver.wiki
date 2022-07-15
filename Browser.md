@@ -48,5 +48,5 @@ F2 キーを押すことでも同様にスクリーンショットが撮れま�
 * このブラウザは Chromium を使用しています。
 * 一部環境では表示が崩れる可能性があります。その場合は[FAQ](https://github.com/yosxpeee/ElectronicObserver/wiki/FAQ)を参照して対応するか、[プロキシモードで接続](https://github.com/yosxpeee/ElectronicObserver/wiki/Install)してください。
 * ブラウザ部は別のプロセスとして働きます。
-* 艦これ本体の音量調整等は ElectronicObserver.exe ではなく EOBrowser.exe から行ってください。
-* キャッシュの削除は、本ツールを終了した状態で BrowserCache フォルダを削除することで行えます。
+* 艦これ本体の音量調整等は`ElectronicObserver.exe`ではなく`EOBrowser.exe`から行ってください。
+* キャッシュの削除は、本ツールを終了した状態で`BrowserCache`フォルダを削除することで行えます。
