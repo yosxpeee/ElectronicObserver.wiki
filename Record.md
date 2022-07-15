@@ -8,6 +8,60 @@
 * 敵編成
 * 艦船パラメータ
 
-レコードは、 Record フォルダ内に自動的に保存されます。
-また、[メインウィンドウ](https://github.com/andanteyk/ElectronicObserver/wiki/Main)のファイル→レコードからでも手動で読み込みと保存が行えます。
+レコードは、`Record`フォルダ内に自動的に保存されます。  
+また、[メインウィンドウ](https://github.com/yosxpeee/ElectronicObserver/wiki/Main)のファイル→レコードからでも手動で読み込みと保存が行えます。  
 (レコードの内容がファイルに保存されるのはツール終了時か自動保存時であるため、ツールを終了させることなくデータが今すぐ欲しいときに有用です)
+
+## 詳細
+### 建造履歴
+ファイル名: ConstructionRecord.csv
+* 建造艦船ID/艦船名
+* 建造日時
+* 投入資材
+* 大型艦建造かどうか
+* 空きドックの数
+* 旗艦ID/旗艦名
+* 司令部Lv
+### 開発履歴
+ファイル名: DevelopmentRecord.csv
+* 開発装備ID/装備名
+* 開発日時
+* 投入資材
+* 旗艦ID/旗艦名/旗艦艦種
+* 司令部Lv
+### 敵編成記録
+ファイル名: EnemyFleetRecord.csv
+([羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)の敵編成予測に使用します)
+* 敵編成ID
+* 敵艦隊名
+* 海域・セルID・難易度
+* 陣形
+* 所属艦名・IDリスト
+* 経験値
+### 資源履歴
+ファイル名: ResourceRecord.csv
+* 記録日時
+* 各資源・資材量
+* 司令部Lv・提督経験値
+### 艦船ドロップ履歴
+ファイル名: ShipDropRecord.csv
+* ドロップ艦ID/艦名
+* ドロップアイテムID/アイテム名
+* ドロップ装備ID/装備名
+* 記録日時
+* 海域/セル/難易度
+* ボスかどうか
+* 敵編成ID
+* 勝利ランク
+* 司令部Lv
+### 艦船パラメータ記録
+ファイル名: ShipParameterRecord.csv
+([図鑑](https://github.com/andanteyk/ElectronicObserver/wiki/Album)・[羅針盤](https://github.com/andanteyk/ElectronicObserver/wiki/Compass)等の表示に使用します)
+* 艦船ID/艦名
+* 各種パラメータ
+* 初期装備/搭載機数
+* ドロップ・図鑑説明
+### 備考
+* 資源履歴は「毎時0分を過ぎてから最初に母港に戻った時」に記録されます。
+* ツール終了時にレコードファイルがロックされている(Excelで開いているなど)場合、データは失われます。ご注意ください。
+* 艦船パラメータ記録の図鑑欄は手書きできます。深海棲艦の紹介文などを書き込むこともできます。
