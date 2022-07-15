@@ -29,7 +29,7 @@
 * 戦果
 * 任務
 * 情報
-* 羅針盤
+* [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
 * 戦闘
 * ブラウザ
 * ログ
@@ -41,8 +41,8 @@
 * 開発記録
 * 建造記録
 * 資源チャート
-* 艦船図鑑
-* 装備図鑑
+* [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
+* [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
 * 対空砲火詳細
 * 編成画像出力
 * 基地航空隊編成
