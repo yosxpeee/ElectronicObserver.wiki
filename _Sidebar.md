@@ -5,6 +5,7 @@
         * [レイアウト](https://github.com/yosxpeee/ElectronicObserver/wiki/Layout)
         * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
+        * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
         * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
     * ツール
