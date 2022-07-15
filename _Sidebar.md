@@ -6,8 +6,8 @@
         * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
     * ツール
-        * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
         * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
+        * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
         * [編成画像出力](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)
 * その他
     * [インストール](https://github.com/yosxpeee/ElectronicObserver/wiki/install)
