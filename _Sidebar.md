@@ -7,6 +7,7 @@
     * 表示
         * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
+        * [戦闘](https://github.com/yosxpeee/ElectronicObserver/wiki/Battle)
         * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
     * ツール
         * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
