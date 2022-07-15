@@ -4,7 +4,7 @@
 ## ダウンロード
 [Release](https://github.com/yosxpeee/ElectronicObserver/releases) から最新のものをご利用ください。
 ## インストール
-インストールについては こちら を参照ください。
+インストールについては [こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/Install) を参照ください。
 ## 各機能について
 全ての機能において艦これ本体の送受信する情報に干渉する操作は行っていません。
 ## ファイル
