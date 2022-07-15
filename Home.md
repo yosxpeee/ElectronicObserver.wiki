@@ -13,7 +13,9 @@
 * [レコード](https://github.com/yosxpeee/ElectronicObserver/wiki/Record)
 * [レイアウト](https://github.com/yosxpeee/ElectronicObserver/wiki/Layout)
 * 通知
-* 設定
+    * すべての通知をミュート
+        * 一時的にすべての通知が発生しないようにします。
+* [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
 * 終了
     * 七四式を終了します。
 ### 表示
