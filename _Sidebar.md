@@ -8,3 +8,4 @@
     * ツール
 * その他
     * [インストール](https://github.com/yosxpeee/ElectronicObserver/wiki/install)
+    * [FAQ](https://github.com/yosxpeee/ElectronicObserver/wiki/FAQ)
