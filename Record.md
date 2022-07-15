@@ -56,7 +56,7 @@
 * 司令部Lv
 ### 艦船パラメータ記録
 ファイル名: ShipParameterRecord.csv
-([図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/Album)・[羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)等の表示に使用します)
+([艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)・[装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)・[羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)等の表示に使用します)
 * 艦船ID/艦名
 * 各種パラメータ
 * 初期装備/搭載機数
