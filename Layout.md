@@ -4,10 +4,11 @@
 ## 復元
 以下に保存されたレイアウトのファイルからレイアウトを復元します。  
 初期設定では`[七四式のインストールディレクトリ]\Settings\WindowLayout.zip` から復元されます。
-
+[設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)からファイルパスを変更可能です。
 ## 保存
 現在のレイアウトを以下のファイルに保存します。  
 初期設定では`[七四式のインストールディレクトリ]\Settings\WindowLayout.zip` に保存されます。
+[設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)からファイルパスを変更可能です。
 ## 別のファイルから復元
 任意のレイアウトを記録したファイルからレイアウトを復元します。  
 他の人からレイアウトのファイルを受け取った場合にお使いください。
