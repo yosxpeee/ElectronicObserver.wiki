@@ -30,7 +30,7 @@
 * 基地航空隊
 * 司令部
 * 戦果
-* 任務
+* [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
 * 情報
 * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
 * [戦闘](https://github.com/yosxpeee/ElectronicObserver/wiki/Battle)
