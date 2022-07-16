@@ -37,6 +37,18 @@
 下記機能が実装されたため、あまり利用価値はない感があります。
 ### 編成画像を出力
 詳細は[こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)を参照してください。  
-現在の編成を画像として出力します。↓はバナー(大型)で出力した例となります。  
+現在の編成を画像として出力します。↓はカード(大型)で出力した例となります。  
 ![FleetImageSample](https://user-images.githubusercontent.com/29325179/179354613-b8aa0dee-15ee-4acd-9e9b-e5ebd4a037a2.png)
-。
+***
+ウィンドウ下部には個艦の情報を表示します。左から
+* 艦名 (パラメータ(基本値/装備込み)。右クリックで[艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)を開きます)
+* 現在のレベル/次のレベルに必要な経験値 (累積経験値/改装・Lv99・Lv175までの必要経験値。右クリックで[必要経験値計算](https://github.com/yosxpeee/ElectronicObserver/wiki/ExpChecker)を開きます)
+* HP (パーセンテージ/中破・大破までのダメージ/入渠時間・1HPあたりの入渠時間)
+* コンディション (キラ遠征可能回数/疲労回復目安)
+* 搭載燃料/弾薬ゲージ (搭載資源の具体値)
+* 装備アイコン・搭載機数 (具体的な装備と改修値/搭載機数/昼戦・夜戦・対空攻撃種別/各フェーズの威力)
+
+です。マウスオーバーすると詳細データ(括弧内)が確認できます。  
+なお、搭載機数表示は減少していると赤色、全損していると紫色、艦載機以外を搭載している場合は灰色になります。  
+
+[設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config) (サブウィンドウ/艦隊)から各種レイアウトを変更することができます。
