@@ -25,7 +25,7 @@
 * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
 * [艦隊一覧](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetList)
 * [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
-* 編成プリセット
+* [編成プリセット](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetPreset)
 * [入渠](https://github.com/yosxpeee/ElectronicObserver/wiki/Dock)
 * [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
 * [基地航空隊](https://github.com/yosxpeee/ElectronicObserver/wiki/BaseAirCorps)
