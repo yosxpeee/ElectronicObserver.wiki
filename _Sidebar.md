@@ -6,7 +6,7 @@
         * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
         * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
-        * 艦隊一覧
+        * [艦隊一覧](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetList)
         * [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
         * 艦隊プリセット
         * [入渠](https://github.com/yosxpeee/ElectronicObserver/wiki/Dock)
