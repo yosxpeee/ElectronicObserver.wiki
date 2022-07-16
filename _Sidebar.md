@@ -3,6 +3,7 @@
     * ファイル
         * [レコード](https://github.com/yosxpeee/ElectronicObserver/wiki/Record)
         * [レイアウト](https://github.com/yosxpeee/ElectronicObserver/wiki/Layout)
+        * [通知](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)
         * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
         * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
@@ -37,7 +38,6 @@
         * 遠征可否チェック
         * 艦隊分析
     * メニューにはない機能について
-        * [通知機能](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)
         * [癒し処「白波」](https://github.com/yosxpeee/ElectronicObserver/wiki/Whitecap)
 * その他
     * [インストール](https://github.com/yosxpeee/ElectronicObserver/wiki/install)
