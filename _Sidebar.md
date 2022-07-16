@@ -16,7 +16,7 @@
         * [司令部](https://github.com/yosxpeee/ElectronicObserver/wiki/Headquarters)
         * [戦果](https://github.com/yosxpeee/ElectronicObserver/wiki/Senka)
         * [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
-        * 情報
+        * [情報](https://github.com/yosxpeee/ElectronicObserver/wiki/Information)
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
         * [戦闘](https://github.com/yosxpeee/ElectronicObserver/wiki/Battle)
         * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
