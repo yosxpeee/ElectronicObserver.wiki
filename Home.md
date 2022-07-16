@@ -26,7 +26,7 @@
 * [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
 * 編成プリセット
 * 入渠
-* 工廠
+* [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
 * 基地航空隊
 * 司令部
 * 戦果
