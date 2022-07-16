@@ -9,6 +9,7 @@
         * [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
         * [入渠](https://github.com/yosxpeee/ElectronicObserver/wiki/Dock)
         * [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
+        * [司令部](https://github.com/yosxpeee/ElectronicObserver/wiki/Headquarters)
         * [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
         * [戦闘](https://github.com/yosxpeee/ElectronicObserver/wiki/Battle)
