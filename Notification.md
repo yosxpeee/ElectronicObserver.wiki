@@ -1,4 +1,5 @@
 # 通知機能
+![notification](https://user-images.githubusercontent.com/29325179/179352343-df8ca04d-e417-44db-bddb-b8e9ef60f0bc.png)
 ## 概要
 遠征の帰投や艦船の建造といったイベントを通知する機能です。  
 本ツールには以下の通知が実装されています。
