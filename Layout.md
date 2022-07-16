@@ -3,10 +3,11 @@
 ![image](https://user-images.githubusercontent.com/29325179/179296225-84db980a-81d9-4075-bc2c-fd486e26793d.png)
 ## 復元
 以下に保存されたレイアウトのファイルからレイアウトを復元します。  
-[七四式のインストールディレクトリ]\Settings\WindowLayout.zip
+初期設定では`[七四式のインストールディレクトリ]\Settings\WindowLayout.zip` から復元されます。
+
 ## 保存
 現在のレイアウトを以下のファイルに保存します。  
-[七四式のインストールディレクトリ]\Settings\WindowLayout.zip
+初期設定では`[七四式のインストールディレクトリ]\Settings\WindowLayout.zip` に保存されます。
 ## 別のファイルから復元
 任意のレイアウトを記録したファイルからレイアウトを復元します。  
 他の人からレイアウトのファイルを受け取った場合にお使いください。
