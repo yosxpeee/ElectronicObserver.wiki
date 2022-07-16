@@ -6,7 +6,8 @@
 [Release](https://github.com/yosxpeee/ElectronicObserver/releases) から最新のものをご利用ください。  
 本リポジトリでの更新履歴は [こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/ChangeLog) です。
 ## インストール
-インストールについては [こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/Install) を参照ください。
+インストールについては[こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/Install)を参照ください。  
+更新履歴については[こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/ChangeLog)から確認できます。
 ## 各機能について
 全ての機能において艦これ本体の送受信する情報に干渉する操作は行っていません。  
 以下に[メインウィンドウ](https://github.com/yosxpeee/ElectronicObserver/wiki/Main)のメニューの順に説明を記載、もしくは詳細ページへのリンクを記載します。  
