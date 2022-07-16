@@ -1,5 +1,5 @@
 # 癒し処「白波」
-![whitecap](https://user-images.githubusercontent.com/29325179/179352719-f47b75c5-2485-45ba-bd06-a5473e4e62a7.png)
+![whitecap](https://user-images.githubusercontent.com/29325179/179352719-f47b75c5-2485-45ba-bd06-a5473e4e62a7.png)  
 いわゆるイースターエッグです。  
 ライフゲームを鑑賞することができます。
 ## 操作
