@@ -22,7 +22,7 @@
         * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
         * [ログ](https://github.com/yosxpeee/ElectronicObserver/wiki/Log)
         * [ウインドウキャプチャー](https://github.com/yosxpeee/ElectronicObserver/wiki/WindowCapture)
-        * [JSON](https://github.com/yosxpeee/ElectronicObserver/wiki/JSON)
+        * [JSON](https://github.com/yosxpeee/ElectronicObserver/wiki/Json)
     * ツール
         * 装備一覧
         * ドロップ記録
