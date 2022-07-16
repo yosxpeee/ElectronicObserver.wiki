@@ -6,14 +6,22 @@
         * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
         * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
+        * 艦隊一覧
         * [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
+        * 艦隊プリセット
         * [入渠](https://github.com/yosxpeee/ElectronicObserver/wiki/Dock)
         * [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
+        * 基地航空隊
         * [司令部](https://github.com/yosxpeee/ElectronicObserver/wiki/Headquarters)
+        * 戦果
         * [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
+        * 情報
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
         * [戦闘](https://github.com/yosxpeee/ElectronicObserver/wiki/Battle)
         * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
+        * ログ
+        * ウインドウキャプチャー
+        * JSON
     * ツール
         * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
         * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
