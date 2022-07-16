@@ -335,7 +335,7 @@ Twitter に PNG 形式の画像をアップロードする際、そのままだ�
 有効な場合、`BrowserLog.log`にブラウザのエラーログを保存します。  
 問題解決に役立つかもしれませんが、書き込みによって動作が重くなる可能性があります。  
 通常時は無効化しておくことを推奨します。
-### 基地航空隊
+### [基地航空隊](https://github.com/yosxpeee/ElectronicObserver/wiki/BaseAirCorps)
 ### JSON
 ***
 ## 通知
