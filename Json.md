@@ -23,6 +23,6 @@ API のドキュメントを生成するためのものです。一般的には�
 ## Raw タブ
 受信データの生データ(テキスト形式)を表示します。
 ## Config タブ
-設定を変更します。詳細は[設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config#JSON)をご確認ください。
+設定を変更します。詳細は[設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config#Json)をご確認ください。
 ## 備考
 * API の記録ファイルをドラッグ＆ドロップすることでも表示することができます。
