@@ -67,4 +67,4 @@
 * バージョン情報
     * ベースとなっている[オリジナル](https://github.com/andanteyk/ElectronicObserver)のバージョンと本リポジトリでのバージョンが表示されます。
 ### メニューにはない機能
-* [通知](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)
+* [通知機能](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)
