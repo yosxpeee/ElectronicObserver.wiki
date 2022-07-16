@@ -48,7 +48,7 @@
 * 資源チャート
 * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
 * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
-* 対空砲火詳細
+* [対空砲火詳細](https://github.com/yosxpeee/ElectronicObserver/wiki/AntiAirFire)
 * [編成画像出力](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)
 * 基地航空隊編成
 * 必要経験値計算
