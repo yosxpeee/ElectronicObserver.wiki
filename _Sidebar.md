@@ -7,6 +7,7 @@
     * 表示
         * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
         * [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
+        * [入渠](https://github.com/yosxpeee/ElectronicObserver/wiki/Dock)
         * [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
         * [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
