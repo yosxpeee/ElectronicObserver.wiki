@@ -38,7 +38,7 @@
 * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
 * [ログ](https://github.com/yosxpeee/ElectronicObserver/wiki/Log)
 * [ウインドウキャプチャー](https://github.com/yosxpeee/ElectronicObserver/wiki/WindowCapture)
-* JSON
+* [JSON](https://github.com/yosxpeee/ElectronicObserver/wiki/JSON)
 ### ツール
 以下の機能はフローティングダイアログとして開くことができ、いくつも同じウィンドウを開くことができます。
 * 装備一覧
