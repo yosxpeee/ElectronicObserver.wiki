@@ -36,4 +36,7 @@
 このダイアログの表示内容をそのまま画像としてクリップボードにコピーします。  
 下記機能が実装されたため、あまり利用価値はない感があります。
 ### 編成画像を出力
-現在の編成を画像として出力します。
+詳細は[こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)を参照してください。  
+現在の編成を画像として出力します。↓はバナー(大型)で出力した例となります。  
+![FleetImageSample](https://user-images.githubusercontent.com/29325179/179354613-b8aa0dee-15ee-4acd-9e9b-e5ebd4a037a2.png)
+。
