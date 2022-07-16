@@ -14,7 +14,7 @@
         * [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
         * [基地航空隊](https://github.com/yosxpeee/ElectronicObserver/wiki/BaseAirCorps)
         * [司令部](https://github.com/yosxpeee/ElectronicObserver/wiki/Headquarters)
-        * 戦果
+        * [戦果](https://github.com/yosxpeee/ElectronicObserver/wiki/Senka)
         * [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
         * 情報
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
