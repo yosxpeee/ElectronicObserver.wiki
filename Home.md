@@ -28,7 +28,7 @@
 * [入渠](https://github.com/yosxpeee/ElectronicObserver/wiki/Dock)
 * [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
 * 基地航空隊
-* 司令部
+* [司令部](https://github.com/yosxpeee/ElectronicObserver/wiki/Headquarters)
 * 戦果
 * [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
 * 情報
