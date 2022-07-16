@@ -23,9 +23,19 @@
         * ウインドウキャプチャー
         * JSON
     * ツール
+        * 装備一覧
+        * ドロップ記録
+        * 開発記録
+        * 建造記録
+        * 資源チャート
         * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
         * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
+        * 対空砲火詳細
         * [編成画像出力](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)
+        * 基地航空隊編成
+        * 必要経験値計算
+        * 遠征可否チェック
+        * 艦隊分析
 * その他
     * [インストール](https://github.com/yosxpeee/ElectronicObserver/wiki/install)
     * [更新履歴](https://github.com/yosxpeee/ElectronicObserver/wiki/ChangeLog)
