@@ -27,7 +27,7 @@
 * 編成プリセット
 * [入渠](https://github.com/yosxpeee/ElectronicObserver/wiki/Dock)
 * [工廠](https://github.com/yosxpeee/ElectronicObserver/wiki/Arsenal)
-* 基地航空隊
+* [基地航空隊](https://github.com/yosxpeee/ElectronicObserver/wiki/BaseAirCorps)
 * [司令部](https://github.com/yosxpeee/ElectronicObserver/wiki/Headquarters)
 * 戦果
 * [任務](https://github.com/yosxpeee/ElectronicObserver/wiki/Quest)
