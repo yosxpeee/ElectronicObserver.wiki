@@ -38,6 +38,7 @@
         * 艦隊分析
     * メニューにはない機能について
         * [通知機能](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)
+        * [癒し処「白波」](https://github.com/yosxpeee/ElectronicObserver/wiki/Whitecap)
 * その他
     * [インストール](https://github.com/yosxpeee/ElectronicObserver/wiki/install)
     * [更新履歴](https://github.com/yosxpeee/ElectronicObserver/wiki/ChangeLog)
