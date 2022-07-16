@@ -6,6 +6,7 @@
         * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
     * 表示
         * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
+        * [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
         * [羅針盤](https://github.com/yosxpeee/ElectronicObserver/wiki/Compass)
         * [戦闘](https://github.com/yosxpeee/ElectronicObserver/wiki/Battle)
         * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
