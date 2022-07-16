@@ -9,11 +9,12 @@
 インストールについては [こちら](https://github.com/yosxpeee/ElectronicObserver/wiki/Install) を参照ください。
 ## 各機能について
 全ての機能において艦これ本体の送受信する情報に干渉する操作は行っていません。  
-以下に[メインウィンドウ](https://github.com/yosxpeee/ElectronicObserver/wiki/Main)のメニューの順に説明を記載、もしくは詳細ページへのリンクを記載します。
+以下に[メインウィンドウ](https://github.com/yosxpeee/ElectronicObserver/wiki/Main)のメニューの順に説明を記載、もしくは詳細ページへのリンクを記載します。  
+メニューにない機能は最下部にまとめてあります。
 ### ファイル
 * [レコード](https://github.com/yosxpeee/ElectronicObserver/wiki/Record)
 * [レイアウト](https://github.com/yosxpeee/ElectronicObserver/wiki/Layout)
-* [通知](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)
+* 通知
     * すべての通知をミュート
         * 一時的にすべての通知が発生しないようにします。
 * [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)
@@ -65,3 +66,5 @@
     * 本wikiトップページへのリンクです。ご利用の環境の既定のブラウザで開かれます。
 * バージョン情報
     * ベースとなっている[オリジナル](https://github.com/andanteyk/ElectronicObserver)のバージョンと本リポジトリでのバージョンが表示されます。
+### メニューにはない機能
+* [通知](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)
