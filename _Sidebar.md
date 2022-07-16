@@ -21,7 +21,7 @@
         * [戦闘](https://github.com/yosxpeee/ElectronicObserver/wiki/Battle)
         * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)
         * [ログ](https://github.com/yosxpeee/ElectronicObserver/wiki/Log)
-        * ウインドウキャプチャー
+        * [ウインドウキャプチャー](https://github.com/andanteyk/yosxpeee/wiki/WindowCapture)
         * JSON
     * ツール
         * 装備一覧
