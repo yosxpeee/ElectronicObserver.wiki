@@ -23,7 +23,7 @@
 各機能はそれぞれウィンドウとして独立しており、自由にドッキング・タブ化するなどしてレイアウト可能です。
 * [艦隊](https://github.com/yosxpeee/ElectronicObserver/wiki/Fleet)
 * 艦隊一覧
-* 艦船グループ
+* [艦船グループ](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipGroup)
 * 編成プリセット
 * 入渠
 * 工廠
