@@ -53,7 +53,7 @@
 * [基地航空隊編成](https://github.com/yosxpeee/ElectronicObserver/wiki/BaseAirCorpsSimulator)
 * [必要経験値計算](https://github.com/yosxpeee/ElectronicObserver/wiki/ExpChecker)
 * [遠征可否チェック](https://github.com/yosxpeee/ElectronicObserver/wiki/ExpeditionCheck)
-* 艦隊分析
+* [艦隊分析](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetAnalysis)
 
 以下の機能はWebページへのリンクです。ご利用の環境の既定のブラウザで開かれます。
 * 艦これ運営Twitter
