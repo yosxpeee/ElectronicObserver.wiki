@@ -44,7 +44,7 @@
 * [装備一覧](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentList)
 * [ドロップ記録](https://github.com/yosxpeee/ElectronicObserver/wiki/DropRecord)
 * [開発記録](https://github.com/yosxpeee/ElectronicObserver/wiki/DevelopmentRecord)
-* 建造記録
+* [建造記録](https://github.com/yosxpeee/ElectronicObserver/wiki/ConstructionRecord)
 * 資源チャート
 * [艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)
 * [装備図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentAlbum)
