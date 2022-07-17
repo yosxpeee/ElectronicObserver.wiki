@@ -316,6 +316,8 @@ ver. 2.7.0 現在、解決策が見つかっていません。
 不正な装備をしている場合、そのスロットの背景が紅くなるようにしています。  
 空母ヲ級 Flagship(新型艦載機)の最大装備スロットは3つですが、4つの艦載機を装備しています。  
 ~~本件に限らず敵艦は割とレギュレーション違反をしてきます。ズルいですね。~~
+### [よくわからないうごうごするもの](https://github.com/yosxpeee/ElectronicObserver/wiki/Whitecap)が開いた
+たまにはそういうこともあります。
 ### オフラインでも[艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)が見たい
 1. [設定](https://github.com/yosxpeee/ElectronicObserver/wiki/Config)→`通信`タブ→`通信データを保存する`を有効にして、Responseにチェックを入れます。  
 また、`デバッグ`タブ→`デバッグ メニューを有効にする`をチェックします。
