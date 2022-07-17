@@ -1,5 +1,3 @@
-※現在工事中。あっちこっちページがなかったりしてます。
-
 # 七四式電子観測儀
 ![01_home01](https://user-images.githubusercontent.com/29325179/179132233-a94d0b42-06e6-48ed-b23f-fb544dec1a31.png)
 ## ダウンロード
