@@ -35,7 +35,7 @@
         * [編成画像出力](https://github.com/yosxpeee/ElectronicObserver/wiki/FleetImageGenerator)
         * [基地航空隊編成](https://github.com/yosxpeee/ElectronicObserver/wiki/BaseAirCorpsSimulator)
         * [必要経験値計算](https://github.com/yosxpeee/ElectronicObserver/wiki/ExpChecker)
-        * 遠征可否チェック
+        * [遠征可否チェック](https://github.com/yosxpeee/ElectronicObserver/wiki/ExpeditionCheck)
         * 艦隊分析
     * メニューにはない機能について
         * [癒し処「白波」](https://github.com/yosxpeee/ElectronicObserver/wiki/Whitecap)
