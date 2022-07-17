@@ -41,7 +41,7 @@
 * [JSON](https://github.com/yosxpeee/ElectronicObserver/wiki/Json)
 ### ツール
 以下の機能はフローティングダイアログとして開くことができ、いくつも同じウィンドウを開くことができます。
-* 装備一覧
+* [装備一覧](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentList)
 * ドロップ記録
 * 開発記録
 * 建造記録
