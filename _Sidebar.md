@@ -24,7 +24,7 @@
         * [ウインドウキャプチャー](https://github.com/yosxpeee/ElectronicObserver/wiki/WindowCapture)
         * [JSON](https://github.com/yosxpeee/ElectronicObserver/wiki/Json)
     * ツール
-        * 装備一覧
+        * [装備一覧](https://github.com/yosxpeee/ElectronicObserver/wiki/EquipmentList)
         * ドロップ記録
         * 開発記録
         * 建造記録
