@@ -11,7 +11,9 @@
 #### カード(大型)
 ![FleetImageSample](https://user-images.githubusercontent.com/29325179/179388156-55ca1cd7-1a62-4d63-ae2f-c6ca51cf2857.png)
 #### カットイン(中型)
+![FleetImageSampleMid](https://user-images.githubusercontent.com/29325179/179388352-16342161-fe26-42b5-aade-afea97c36a07.png)
 #### バナー(小型)
+![FleetImageSampleS](https://user-images.githubusercontent.com/29325179/179388760-0bb86c21-ba61-4ce7-8420-ee61543286c8.png)
 ### 対象艦隊
 出力する艦隊を指定します。  
 デフォルトではこのダイアログを開いた艦隊(連合艦隊編成時は連合艦隊)が指定されています。
