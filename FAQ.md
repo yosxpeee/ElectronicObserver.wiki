@@ -129,6 +129,15 @@ Excel は、データ読み込み時に日付や数値を勝手に変換する�
 対策としては、以下のものが考えられます。
 * [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)のツールバーのメニューから「スタイルシートを適用する」のチェックを入れなおす(再度適用・捕捉を試みます)
 * 再読み込みする
+
+また、以下のようなエラーが出るケースもあります。
+```
+System.Runtime.InteropServices.ExternalException (0x80004005): GDI+ で汎用エラーが発生しました。
+   場所 System.Drawing.Image.Save(String filename, ImageCodecInfo encoder, EncoderParameters encoderParams)
+   場所 Browser.FormBrowser.<SaveScreenShot>d__53.MoveNext() 場所 D:\GitHub\01_MyRepo\ElectronicObserver\Browser\FormBrowser.cs:行 730
+追加情報 : スクリーンショットの保存に失敗しました。
+```
+このようなエラーが出た場合は保存先のアクセス件があるかどうか確認してください。
 ## [通知](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)の音が出ない・BGMプレイヤーで再生できない
 音声の再生には Windows Media Player のインストールが必要です。
 ## 「エラーが発生したため、ページを更新します」という旨のダイアログが表示される　　
