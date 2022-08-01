@@ -137,7 +137,7 @@ System.Runtime.InteropServices.ExternalException (0x80004005): GDI+ で汎用エ
    場所 Browser.FormBrowser.<SaveScreenShot>d__53.MoveNext() 場所 D:\GitHub\01_MyRepo\ElectronicObserver\Browser\FormBrowser.cs:行 730
 追加情報 : スクリーンショットの保存に失敗しました。
 ```
-このようなエラーが出た場合は保存先のアクセス件があるかどうか確認してください。
+このようなエラーが出た場合は保存先へのアクセス権限があるかどうか確認してください。
 ## [通知](https://github.com/yosxpeee/ElectronicObserver/wiki/Notification)の音が出ない・BGMプレイヤーで再生できない
 音声の再生には Windows Media Player のインストールが必要です。
 ## 「エラーが発生したため、ページを更新します」という旨のダイアログが表示される　　
