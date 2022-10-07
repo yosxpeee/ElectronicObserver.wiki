@@ -1,7 +1,7 @@
 # 艦隊分析
-![FleetAnalysis](https://user-images.githubusercontent.com/29325179/179390576-d69e7d7b-00f4-425c-b1c2-521f4f8c7eff.png)  
+![image](https://user-images.githubusercontent.com/29325179/194639248-2d5a838c-7251-4844-a07f-3c682e1645cb.png)
 艦隊の簡易分析を行います。  
-すべてのデータはLv1の艦を除外しています。
+すべてのデータはロック済みかつLv2以上の艦になっています。
 ## 艦種別
 艦種ごとの最大Lv、平均Lvが何隻いるかをレーダーチャート表示します。
 ## レベル帯別
