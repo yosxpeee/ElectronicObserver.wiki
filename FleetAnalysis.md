@@ -1,5 +1,7 @@
 # 艦隊分析
-![image](https://user-images.githubusercontent.com/29325179/194639248-2d5a838c-7251-4844-a07f-3c682e1645cb.png)
+<img src="https://user-images.githubusercontent.com/29325179/194639248-2d5a838c-7251-4844-a07f-3c682e1645cb.png" width="40%">
+<img src="https://user-images.githubusercontent.com/29325179/194639427-24cfc677-842f-474b-8e35-34a5605f166e.png" width="40%">  
+
 艦隊の簡易分析を行います。  
 すべてのデータはロック済みかつLv2以上の艦になっています。
 ## 艦種別
