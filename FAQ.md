@@ -298,6 +298,9 @@ ver. 2.7.0 現在、解決策が見つかっていません。
 設定→サブウィンドウ→ブラウザ→カラープロファイルを sRGB に固定する　をチェックし、本ツールを再起動すると改善する可能性があります。
 ## [ブラウザ](https://github.com/yosxpeee/ElectronicObserver/wiki/Browser)のキャッシュを削除したい
 本ツールを終了した状態で、 BrowserCache フォルダを削除するとキャッシュが消えます。
+## 予期しない装備シナジー検出がされる
+艦船のデータが壊れている可能性が高いです。  
+[艦船図鑑](https://github.com/yosxpeee/ElectronicObserver/wiki/ShipAlbum)を開いて、ファイル＞デフォルトレコードから更新をしてみてください。
 ***
 ## 疑問点・要望等
 ### お問い合わせ先はないの？
